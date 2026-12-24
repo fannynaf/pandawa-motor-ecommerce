@@ -1,0 +1,1 @@
+v18: Beranda publik mempertahankan jam WIB real-time v17. Checkout menampilkan pilihan pemasangan per produk, jumlah unit, tarif dan subtotal per produk sebelum total pembayaran. Detail pesanan menampilkan subtotal jasa. Tidak ada perubahan skema atau jadwal operasional. Kompilasi javac --release 17 berhasil; GUI dan MySQL belum diuji.
