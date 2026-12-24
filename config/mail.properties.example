@@ -1,0 +1,9 @@
+# Salin file ini menjadi mail.properties, lalu sesuaikan dengan konfigurasi SMTP Anda.
+mail.host=smtp.gmail.com
+mail.port=587
+mail.security=STARTTLS
+mail.smtp.auth=true
+mail.username=email-anda@gmail.com
+mail.password=app-password-anda
+mail.from=email-anda@gmail.com
+mail.fromName=PT. Pandawa Motor Kemakmuran
